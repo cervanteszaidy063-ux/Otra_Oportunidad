@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>otra_oportunidad.js</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background-grid"></div>
+
+    <main class="ide-shell">
+      <header class="top-bar">
+        <div class="traffic-lights">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="top-title">C:\love\otra_oportunidad&gt;</div>
+      </header>
+
+      <div class="intro-banner" id="intro-banner">
+        <p class="intro-text">
+          <strong>Hola.</strong> Esta es una página hecha con código, pero no necesitas saber nada de eso.
+          A la izquierda verás una lista de <em>“funciones”</em> (son como botones con nombre raro).
+          <strong>Solo haz clic en cualquiera</strong> y aquí en el centro aparecerá un mensaje que te escribí para ti.
+          Puedes hacer clic en todas, en el orden que quieras. 💚
+        </p>
+        <button type="button" class="intro-close" id="intro-close" aria-label="Cerrar">×</button>
+      </div>
+
+      <section class="layout">
+        <aside class="sidebar">
+          <div class="hackeo-card">
+            <span class="hackeo-icon">♥</span>
+            <p class="hackeo-text">Tú hackeaste mi corazón de la manera más bonita. Entraste sin permiso y te quedaste para siempre.</p>
+          </div>
+          <div class="sidebar-title">Mensajes para ti (haz clic en cualquiera)</div>
+          <p class="sidebar-hint">Cada uno tiene algo que quiero decirte.</p>
+          <ul class="function-list" id="function-list"></ul>
+
+          <div class="status-section">
+            <div class="status-title">Estado</div>
+            <div class="status-item">
+              <span class="label">ejecutadas</span>
+              <span class="value" id="status-count">0</span>
+            </div>
+            <div class="status-item">
+              <span class="label">pendientes</span>
+              <span class="value value-love" id="status-pending">—</span>
+            </div>
+          </div>
+        </aside>
+
+        <section class="editor-panel">
+          <div class="panel-tabs">
+            <span class="panel-tab active">Output</span>
+          </div>
+          <div class="output-panel" id="output-panel">
+            <div class="output-placeholder" id="output-placeholder">
+              <span class="output-icon">▶</span>
+              <p><strong>Haz clic en cualquiera de los mensajes de la izquierda</strong> y aquí aparecerá lo que te quiero decir.</p>
+              <p class="output-sub">Puedes ir abriendo todos, como sobres con palabras para ti.</p>
+            </div>
+            <div class="output-content" id="output-content"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="terminal">
+        <div class="terminal-header">
+          <span>TERMINAL</span>
+          <span class="terminal-path">PS C:\love\otra_oportunidad&gt;</span>
+        </div>
+        <div class="terminal-body" id="terminal-body"></div>
+        <div class="terminal-input-line">
+          <span class="prompt">></span>
+          <span class="typed" id="typed-command"></span>
+          <span class="cursor"></span>
+        </div>
+      </section>
+
+      <footer class="bottom-bar">
+        <span>Cuando quieras: el botón de abajo es para la pregunta más importante.</span>
+        <button class="primary-btn" id="btn-aceptar">¿Me das otra oportunidad?</button>
+      </footer>
+    </main>
+
+    <div class="overlay" id="overlay">
+      <div class="overlay-card">
+        <h2>if (tú_dices_sí) {</h2>
+        <p>
+          Prometo que cada día voy a demostrarte que valió la pena confiar en mí de nuevo.
+        </p>
+        <p>
+          No quiero que esto sea solo una página web bonita, quiero que sea el primer
+          commit de la mejor versión de mí para ti.
+        </p>
+        <button id="overlay-close">Cerrar</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
